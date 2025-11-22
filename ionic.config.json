@@ -1,0 +1,7 @@
+{
+  "name": "practice_tugas_3",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
